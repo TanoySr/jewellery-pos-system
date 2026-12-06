@@ -1,0 +1,60 @@
+/* ---------- Phase 2: POS / dues / orders ---------- */
+.rate-bar{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-bottom:16px;padding:14px 18px}
+.rate-bar-title{display:flex;align-items:center;gap:8px;min-width:150px}
+.rate-bar-title svg{width:20px;height:20px;color:var(--gold-text)}
+.rate-items{display:flex;flex-wrap:wrap;gap:10px;flex:1}
+.rate-item{display:flex;flex-direction:column;gap:2px;padding:8px 14px;border-radius:12px;background:var(--surface2);border:1px solid var(--border);min-width:110px}
+.rate-item span{font-size:.74rem;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.rate-item strong{font-size:1.02rem;font-variant-numeric:tabular-nums}
+.pos-layout{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:16px;align-items:start}
+.pos-main,.pos-side{display:flex;flex-direction:column;gap:16px;min-width:0}
+.pos-side{position:sticky;top:calc(var(--topbar-h,72px) + 12px)}
+.scan-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.scan-row .input,.scan-row .select{flex:1;min-width:160px}
+.mini-split{display:flex;gap:6px;align-items:center}
+.mini-split .select{flex:0 0 110px}
+.mini-split .input{flex:1;min-width:70px}
+.pos-table .line-name{min-width:140px}
+.pos-table .line-num{max-width:110px}
+.pos-table .line-hsn{max-width:90px;height:34px;min-height:34px;padding:4px 8px;font-size:.82rem}
+.pos-table td{vertical-align:top}
+.pos-table td.num{white-space:nowrap}
+.row-actions{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.hold-list{display:flex;flex-direction:column;gap:10px}
+.hold-item{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;border-radius:12px;background:var(--surface2);border:1px solid var(--border)}
+.pos-summary .sum-row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:7px 0;border-bottom:1px solid var(--border);font-size:.95rem}
+.pos-summary .sum-row:last-child{border-bottom:none}
+.pos-summary .sum-row span{color:var(--muted);font-weight:600}
+.pos-summary .sum-row strong{font-variant-numeric:tabular-nums;font-weight:800}
+.pos-summary .sum-row.grand{font-size:1.15rem;padding-top:12px}
+.pos-summary .sum-row.grand strong{color:var(--gold-text);font-size:1.35rem}
+.pos-summary .sum-row.credit strong{color:var(--ok)}
+.pos-summary .sum-row.due strong{color:var(--warn)}
+.pos-sticky{position:sticky;bottom:calc(12px + var(--safe-b));z-index:40;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-top:16px;padding:14px 18px;border-radius:var(--radius);background:color-mix(in srgb,var(--surface) 96%, transparent);border:1px solid color-mix(in srgb,var(--gold) 35%, var(--border));box-shadow:var(--shadow);backdrop-filter:blur(12px)}
+.pos-sticky-total{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px}
+.pos-sticky-total>span:first-child{font-size:.82rem;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.pos-sticky-total strong{font-size:1.5rem;font-weight:900;color:var(--gold-text);font-variant-numeric:tabular-nums}
+.pos-sticky-actions{display:flex;flex-wrap:wrap;gap:8px}
+.reversed-row{opacity:.62}
+.reversed-row td{text-decoration:line-through}
+.reversed-row td:last-child{text-decoration:none}
+@media (max-width:1180px){
+  .pos-layout{grid-template-columns:minmax(0,1fr) 330px}
+}
+@media (max-width:900px){
+  .pos-layout{grid-template-columns:1fr}
+  .pos-side{position:static}
+  .rate-bar{flex-direction:column;align-items:stretch}
+  .rate-items{justify-content:space-between}
+}
+@media (max-width:760px){
+  .pos-sticky{bottom:calc(78px + var(--safe-b));padding:12px 14px}
+  .pos-sticky-total strong{font-size:1.25rem}
+  .pos-sticky-actions{width:100%}
+  .pos-sticky-actions .btn{flex:1;min-width:110px}
+  .pos-table .line-num{max-width:none;width:120px}
+  .pos-table .mini-split{flex-direction:column;align-items:stretch}
+  .pos-table .mini-split .select{flex:none}
+  .scan-row .input,.scan-row .select{min-width:100%}
+  .rate-item{flex:1;min-width:calc(50% - 8px)}
+}

@@ -1,0 +1,6 @@
+{
+  "devDependencies": {
+    "canvas": "2.11.2",
+    "jsdom": "24.1.3"
+  }
+}

@@ -1,0 +1,259 @@
+PASS POS exposed
+PASS app visible
+PASS loading removed
+PASS selftest:billing_vector
+PASS selftest:due_vector
+PASS selftest:fine_gold_vector
+PASS selftest:local_date
+PASS selftest:fy
+PASS selftest:words_en
+PASS selftest:words_bn
+PASS selftest:words_hi
+PASS selftest:i18n_complete
+PASS selftest:storage_roundtrip
+PASS selftest:p2_numbering_fy
+PASS selftest:p2_oldgold_calc
+PASS selftest:p2_cash_guard
+PASS selftest:p2_pan_guard
+PASS selftest:p2_fifo_logic
+PASS selftest:p34_fine
+PASS selftest:p34_csv
+PASS selftest:p34_audit_chain
+PASS selftest:p34_scheme_months
+PASS selftest:p34_permissions_owner
+PASS no runtime errors
+PASS view:overview
+PASS view:settings
+PASS view:designer
+PASS view:data
+PASS view:bill
+PASS view:orders
+PASS view:dues
+Unable to revert mtime: /usr/local/share/fonts
+PASS view:stock
+PASS view:customers
+PASS view:reports
+PASS view:users
+PASS view:backup
+PASS view:rates
+PASS view:oldgold
+PASS lang en
+PASS i18n en title
+PASS lang hi
+PASS lang bn
+PASS i18n usage complete
+PASS draft preserved
+PASS save settings
+PASS saved name
+PASS invalid gstin blocked
+PASS valid gstin saves
+PASS invoice preview
+PASS a5 preview
+PASS column toggle changes preview
+PASS save designer
+PASS designer saved a5
+PASS print called
+PASS print root filled
+PASS invoice lang hi while ui bn
+PASS invoice hindi text
+PASS p2 pos vector
+PASS p2 invoice created
+PASS p2 split payments
+PASS p2 stock add
+PASS p2 fifo receive
+PASS p2 overpay advance
+PASS p2 reverse payment
+PASS p2 old gold
+PASS p2 order fine gold
+PASS p2 cancel keeps number
+PASS p2 credit note series
+PASS p2 cash guard
+PASS p2 pan guard
+PASS p2 wa link
+PASS p2 print invoice
+PASS p2 view:bill
+PASS p2 view:orders
+PASS p2 view:dues
+PASS p2 view:customers
+PASS p2 view:rates
+PASS p2 no runtime errors
+PASS export json
+PASS invalid import rejected
+PASS import confirm modal
+PASS imported
+PASS demo reset
+PASS p2 estimate type
+PASS p2 estimate no dues/payments
+PASS p2 nonGst zero tax
+PASS p2 nonGst invoice
+PASS p2 hold
+PASS p2 resume
+PASS p2 invalid PAN blocked
+PASS p2 invalid Aadhaar blocked
+PASS p2 invalid GSTIN blocked
+PASS p2 customer saved
+PASS p2 oldgold view
+PASS p2 oldgold global add
+PASS p2 dayend modal
+PASS p2 dayend date change
+PASS p2 dayend print
+PASS p2 backdated payment
+PASS p2 mixed order gold credit
+PASS p2 Alt+N new bill
+PASS p2 Ctrl+S saves bill
+PASS p2 walk-in option
+PASS p2 statement reversal
+PASS p2 stock sold on invoice
+PASS p2 cancel restores stock
+PASS p2 new i18n keys
+PASS p2 discount lines match bill
+PASS p2 discount line total
+PASS p2 oldgold cross-customer rejected
+PASS p2 oldgold cross-customer not in totals
+PASS p2 gst blocked unregistered
+PASS p2 gst option disabled
+PASS p2 hindi subtotal
+PASS p2 order billed delivered
+PASS p2 order cancel restores made
+PASS p2 paid invoice zero due
+PASS p2 cleared tick in recent list
+PASS p2 extra no runtime errors
+PASS p34 schema/phase
+PASS p34 demo seeded
+PASS p34 stock save
+PASS p34 stock duplicate rejected
+PASS p34 stock invalid net rejected
+PASS p34 barcode svg
+PASS p34 p4_csv parse quoted
+PASS p34 p4_csv atomic reject
+PASS p34 p4_csv import
+PASS p34 p4_csv export
+PASS p34 audit short/excess
+PASS p34 stock view renders
+PASS p34 supplier save
+PASS p34 purchase stock-in
+PASS p34 supplier ledger
+PASS p34 supplier payment
+PASS p34 supplier payment reverse
+PASS p34 purchase return
+PASS p34 itc note
+PASS p34 artisan save
+PASS p34 artisan gold balance
+PASS p34 artisan wages
+PASS p34 artisan wage reverse
+PASS p34 p4_job card
+PASS p34 repair token
+PASS p34 repair bill
+PASS p34 repair cancel restores
+PASS p34 scheme enrol
+PASS p34 scheme instalment
+PASS p34 scheme matured
+PASS p34 scheme totals
+PASS p34 scheme invoice
+PASS p34 scheme payment kind
+PASS p34 scheme cancel restores
+PASS p34 dashboard renders
+PASS p34 dashboard new bill opens POS
+PASS p34 report tab sales
+PASS p34 report tab profit
+PASS p34 report tab stock
+PASS p34 report tab gst
+PASS p34 report tab daybook
+PASS p34 report tab cashbook
+PASS p34 report tab dues
+PASS p34 report tab artisan
+PASS p34 report tab supplier
+PASS p34 report tab scheme
+PASS p34 profit cost snapshot
+PASS p34 cashbook scheme in
+PASS p34 user save
+PASS p34 lock screen
+PASS p34 bad pin rejected
+PASS p34 pin login
+PASS p34 permission deny
+PASS p34 owner login
+PASS p34 audit chain
+PASS p34 audit append
+PASS p34 audit tamper detected
+PASS p34 backup snapshot
+PASS p34 backup preview
+PASS p34 backup restore
+PASS p34 backup list kept
+PASS p34 settings sections
+PASS p34 bengali stock
+PASS p34 hindi suppliers
+PASS p34 view:suppliers
+PASS p34 view:purchases
+PASS p34 view:artisans
+PASS p34 view:repairs
+PASS p34 view:schemes
+PASS p34 view:audit
+PASS p34 view:backup
+PASS p34 view:users
+PASS p34 no runtime errors
+PASS p5 mixed insufficient shop gold rejected
+PASS p5 mixed order saved
+PASS p5 shop stock auto deducted 100 -> 98.5
+PASS p5 shop stock cost reduced proportionally
+PASS p5 customer deposit kept separate
+PASS p5 stock movement recorded
+PASS p5 bill modal defaults to shop gold 1.5g
+PASS p5 mixed invoice charges only shop gold + making
+PASS p5 deposit applied on bill
+PASS p5 invoice shows custody weights
+PASS p5 cancel returns deposit to pending
+PASS p5 cancel does not restore consumed shop stock
+PASS p5 stock view shows custody card
+PASS p5 pending custody shows 1g after cancel
+PASS p5 shop-gold bill defaults to net 10g
+PASS p5 shop-gold invoice on net weight
+PASS p5 UI mixed order deducts shop stock
+PASS p5 no runtime errors
+PASS p6 demo raw lot present
+PASS p6 demo raw lot opening ledger
+PASS p6 raw gold lot added
+PASS p6 raw lot cost = net x rate
+PASS p6 raw opening movement
+PASS p6 zero weight rejected
+PASS p6 duplicate tag rejected
+PASS p6 market value follows daily rate
+PASS p6 totals include raw lot
+PASS p6 shop grams without lot rejected
+PASS p6 insufficient raw gold rejected
+PASS p6 order deducts raw gold 100 -> 89.5
+PASS p6 raw lot cost reduced proportionally
+PASS p6 fine weight uses lot purity
+PASS p6 usage movement stores daily rate + value
+PASS p6 ledger running balance
+PASS p6 pure shop gold creates no customer deposit
+PASS p6 bill defaults to final net 10g
+PASS p6 bill modal shows raw gold lot
+PASS p6 invoice totals on final net
+PASS p6 invoice records lot + used grams
+PASS p6 invoice prints raw gold row
+PASS p6 usage account links order and bill
+PASS p6 stock-page edit keeps raw ledger in sync
+PASS p6 top-up adds grams and cost
+PASS p6 adjust needs reason
+PASS p6 adjust zero rejected
+PASS p6 adjust cannot go below zero
+PASS p6 loss adjustment recorded
+PASS p6 return adjustment recorded
+PASS p6 raw gold view renders
+PASS p6 UI add creates lot
+PASS p6 UI top-up
+PASS p6 UI adjustment
+PASS p6 lot filter keeps ledger to one lot
+PASS p6 statement prints
+PASS p6 ledger copy box
+PASS p6 lots copy box
+PASS p6 permission matrix has raw gold module
+PASS p6 raw gold i18n complete
+PASS p6 order modal autofills shop grams
+PASS p6 UI shop-gold order deducts raw lot
+PASS p6 stock page links raw gold
+PASS p6 no runtime errors
+PASS corrupt recovery app visible
+PASS corrupt recovery demo
+PASS no runtime errors final
+ALL TESTS PASSED
